@@ -1,0 +1,2 @@
+# Breast-Cancer-Prediction-System-using-Machine-Learning-with-KNN
+Breast Cancer Prediction System using Machine Learning with KNN, Decision Tree, and Random Forest algorithms. Features data preprocessing, feature scaling, hyperparameter tuning, ROC-AUC analysis, confusion matrix visualization, model evaluation metrics, and deployment through an interactive Streamlit dashboard for real-time cancer diagnosis predic
